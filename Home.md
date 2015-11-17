@@ -2,7 +2,7 @@
 
 Verwalten Sie Ihre Bienen
 
-![](https://github.com/daknuett/BeeKeeper.wiki/BeeKeeper.png)
+![BeeKeeper](https://github.com/daknuett/BeeKeeper/wiki/BeeKeeper.png)
 
 # Start
 
