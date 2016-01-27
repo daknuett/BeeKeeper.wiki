@@ -58,17 +58,17 @@ Um die Daten zu exportieren, beispielsweise für eine weitere Datenverarbeitung,
 Im sich dann öfnenden Dialog müssen Sie wie folgt verfahren:
 * wählen sie das Zielformat im ersten Feld aus:
 * XML:
- * Erzeugen Sie in Ihrem Dateisystem zuerst eine `.xml`-Datei
  * Klicken Sie auf den Filechooser-Button
- * Wählen Sie im Filechooser-Dialog die Datei aus und drücken Sie `Ok`
+ * Wählen Sie im Filechooser-Dialog den gewünschten Zielordner und drücken Sie `Ok`
  * Drücken Sie `Ok`
  * Die Werte wurden in der Datei gespeichert
 * CSV:
- * Erzeugen Sie ein Verzeichnis für die CSV-Daten
  * Klicken Sie auf den Filechooser-Button
- * Wählen Sie im Filechooser-Dialog den Ordner aus und drücken Sie `Ok`
+ * Wählen Sie im Filechooser-Dialog den gewünschten Ordner aus und drücken Sie `Ok`
  * Drücken Sie `Ok`
  * Die Werte wurden gespeichert
-
+* Die Daten werden gespeichert:
+ * XML-Dateien werden mit einem UNIX-Zeitstempel benannt
+ * CSV-Dateien werden nach Volkname und Bedeutung benannt
 
 ___Empfehlung___: Für Tabellenkalkulationssysteme (wie `LibreOffice Calc` oder `Microsoft Excel`) eignet sich CSV deutlich besser.
